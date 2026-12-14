@@ -1,1 +1,1 @@
-rootProject.name = "FloksKMP"
+rootProject.name = "floks-kmp"
